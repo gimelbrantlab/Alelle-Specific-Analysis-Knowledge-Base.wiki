@@ -20,6 +20,7 @@ Overview of technical challenges in ASE analysis, that reflects the imperfection
 
 * Airpart: Interpretable statistical models for analyzing allelic imbalance in single-cell datasets, *Mu W. et al.*, (2022) Bioinformatics. [DOI:10.1093/bioinformatics/btac212](https://doi.org/10.1093/bioinformatics/btac212)
 
+* A Bayesian mixture model for the analysis of allelic expression in single cells, *Choi, K. et al.*, (2019) Nat Comm. [DOI:10.1038/s41467-019-13099-0](https://doi.org/10.1038/s41467-019-13099-0)
 
 * Single-cell RNA counting at allele and isoform resolution using Smart-seq3, *Hagemann-Jensen M. et al.*, (2020) Nat Biotechnol. [DOI:10.1038/s41587-020-0497-0](https://doi.org/10.1038/s41587-020-0497-0)
 

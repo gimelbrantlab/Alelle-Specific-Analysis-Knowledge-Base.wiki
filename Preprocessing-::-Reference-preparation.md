@@ -5,7 +5,9 @@
 * Creation of allele1 pseudogenome
 
 Same as for `ASEReadCounter*` (
-[Wiki: 1.Reference preparation](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#preparing-files-for-using-as-reference), sections "Files needed at the very beginning of the analysis", "Preparing files for using as reference" and "Reference preparation")
+[Wiki: 1.Reference preparation](https://github.com/gimelbrantlab/ASEReadCounter_star/wiki/1.-Reference-preparation#preparing-files-for-using-as-reference), sections "Files needed at the very beginning of the analysis", "Preparing files for using as reference" and "Reference preparation").
+
+> Note: the only difference, we now don't need allele2/pat pseudogenome, created together with allele1/mat
 
 ## Creating of pseudogenome chimeras for main and spike-in organisms:
 

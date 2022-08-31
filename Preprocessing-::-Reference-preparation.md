@@ -1,7 +1,7 @@
 # Recommendations of reference preparation for spike-ins processing:
 
 ## Reference preparation per organism: 
-* Creation of F1 VCF (ref=allele1, alt=allele2)
+* Creation of F1 VCF (ref=allele1 and alt=allele2, SNPs only)
 * Creation of allele1 pseudogenome
 
 Same as for `ASEReadCounter*` (
@@ -9,7 +9,7 @@ Same as for `ASEReadCounter*` (
 
 ## Creating of pseudogenome chimeras for main and spike-in organisms:
 
-* Joint allele1 fasta
-* Joint gtf
-* Joint F1 VCF
+* Creating of joint allele1 fasta (org1 + org2)
+* Creating of joint gtf (org1 + org2)
+* Creating of joint F1 VCF (org1 + org2)
 

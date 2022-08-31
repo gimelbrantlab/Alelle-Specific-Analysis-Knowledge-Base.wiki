@@ -1,0 +1,1 @@
+Fastq -> Allelic Bam -> Allelic Counts Tables

@@ -11,7 +11,7 @@ Same as for `ASEReadCounter*` (
 
 ## Creating of pseudogenome chimeras for main and spike-in organisms:
 
-* Creating of joint allele1 fasta (org1 + org2)
-* Creating of joint gtf (org1 + org2)
-* Creating of joint F1 VCF (org1 + org2)
+* Creating of joint allele1 fasta (org_main + org_spikein)
+* Creating of joint gtf (org_main + org_spikein)
+* Creating of joint F1 VCF (org_main + org_spikein)
 
